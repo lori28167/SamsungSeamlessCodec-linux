@@ -87,7 +87,7 @@ Reconnect your earbuds and select **ssc** in sound settings. From the repository
 | Galaxy Buds3 Pro | ✅ Works | ⚠️ Experimental: offered by the earbuds, sound quality not confirmed | Up to 229 kbit/s. Tested at 48 kHz on Fedora 44, PipeWire 1.6.10. |
 | Galaxy Buds2 Pro | ✅ Works | ❌ Not offered by the earbuds | 88, 96, 128 and 229 kbit/s sound right. 192 kbit/s [sounds wrong](https://github.com/lori28167/SamsungScalableCodec-linux/issues/3), so bitrate adaptation skips it. |
 | Galaxy Buds (1st gen, SM-R170) | ✅ Works, up to 128 kbit/s | ❌ Not offered by the earbuds | 192 and 229 kbit/s [sound wrong](https://github.com/lori28167/SamsungScalableCodec-linux/issues/7), so a device rule caps this model at 128 kbit/s. Tested at 48 kHz; the automatic cap itself is not yet confirmed on hardware. |
-| Galaxy Buds Core | ✅ Works | Normal SSC works | UHQ not supported by the Buds. |
+| Galaxy Buds Core | ✅ Works | ❌ Not offered by the earbuds | UHQ not supported by the Buds. |
 | Other Galaxy Buds | ❔ Untested | ❔ Untested | Reports and PRs are welcome in [issues](https://github.com/lori28167/SamsungScalableCodec-linux/issues) and [PRs](https://github.com/lori28167/SamsungScalableCodec-linux/pulls). |
 
 ### Tested Wi-Fi/Bluetooth cards
