@@ -99,7 +99,7 @@ Reconnect your earbuds and select **ssc** in sound settings. From the repository
 | Intel Wi-Fi 6 AX200 | `8087:0029` (USB) | Galaxy Buds2 Pro, Ubuntu 26.04, PipeWire 1.6.2 | ✅ Works up to 229 kbit/s ([issue #3](https://github.com/lori28167/SamsungScalableCodec-linux/issues/3)) |
 | Realtek RTL8852BT | `13d3:3619` (USB) | Galaxy Buds3 Pro, Fedora 44, PipeWire 1.6.10 | ⚠️ Works, with occasional disconnections caused by BT card fw issues, also seen with AAC and SBC  |
 | Realtek RTL8852BE | Not reported | Galaxy Buds3 Pro | ⚠️ Works after [disabling the automatic headset profile](#troubleshoot-audio-drops-on-realtek-rtl8852be) ([issue #4](https://github.com/lori28167/SamsungScalableCodec-linux/issues/4)) |
-| Intel Wireless 8265 / 8275 | `8087:0a2b` | Galaxy Buds3 Pro | ❌ Doesn't work ([issue #12](https://github.com/lori28167/SamsungSeamlessCodec-linux/issues/12))|
+| Intel Wireless 8265 / 8275 | `8087:0a2b` | Galaxy Buds3 Pro | ⚠️ Works, with issues on UHQ ([issue #13](https://github.com/lori28167/SamsungSeamlessCodec-linux/issues/13))|
 
 Other cards are untested.
 
